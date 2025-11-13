@@ -1,0 +1,25 @@
+
+# Connect to SFTP server using a password
+#open sftp://ubuntu@apicardapiohits.economysoftware.com.br/ -hostkey="ssh-ed25519 255 LEtr1kT3Xi/UW/4Vsgftg67hf15CjXErBLrOw5ToeKk=" -privatekey="C:\Users\Vieir\Downloads\vpnEsmeralda.ppk" -rawsettings ConsiderDST=0
+open sftp://economy:Economy%40321@201.76.149.115:1222/ -hostkey="ssh-ed25519 255 wVA1MTvWu0BQcnQzjVqMm21SU3Cp3LIHG4SPNot6Qjw=" -privatekey="C:\public\vpnEsmeralda.ppk" -rawsettings ConsiderDST=0
+
+# Upload file
+
+cd /home/economy/fdguest-hotel/dist
+lcd ./dist
+
+#syncronize remote
+
+put ./*
+
+#cd /home/ubuntu/fdguest-hotel/
+#mkdir dao
+#cd dao
+#lcd dao
+#put ./*.js 
+
+# Exit WinSCP
+exit
+
+# Executar o script usando uma linha de comando tipo:
+# "C:\Program Files (x86)\WinSCP\WinSCP.exe" /log="C:\tmp\WinSCP.log" /ini=nul /script="C:\Users\vieir\projetos\economy\back-cardapio\sync.sftp"

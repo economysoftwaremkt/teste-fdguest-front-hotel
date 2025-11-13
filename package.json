@@ -1,0 +1,51 @@
+{
+  "name": "fd-guest-hotel",
+  "version": "2.1.1",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.6.0",
+    "@intercom/messenger-js-sdk": "0.0.13",
+    "axios": "^0.21.1",
+    "chart.js": "^2.9.4",
+    "core-js": "^3.6.5",
+    "cpf-cnpj-validator": "^1.0.3",
+    "dayjs": "^1.11.7",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.1",
+    "moment": "^2.29.3",
+    "register-service-worker": "^1.7.1",
+    "socket.io": "^4.1.2",
+    "socket.io-client": "^4.1.2",
+    "vue": "^2.6.11",
+    "vue-chartjs": "^3.5.1",
+    "vue-flag-icon": "^1.0.6",
+    "vue-html2pdf": "^1.8.0",
+    "vue-i18n": "^8.22.4",
+    "vue-qrcode-component": "^2.1.1",
+    "vue-router": "^3.2.0",
+    "vue-signature-pad": "^2.0.5",
+    "vue-socket.io": "^3.0.10",
+    "vue2-editor": "^2.10.3",
+    "vuex": "^3.4.0",
+    "vuex-persistedstate": "^4.0.0-beta.3"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~4.5.0",
+    "@vue/cli-plugin-eslint": "~4.5.0",
+    "@vue/cli-plugin-pwa": "~4.5.0",
+    "@vue/cli-plugin-router": "~4.5.0",
+    "@vue/cli-plugin-vuex": "~4.5.0",
+    "@vue/cli-service": "~4.5.0",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^6.7.2",
+    "eslint-plugin-vue": "^6.2.2",
+    "sass": "^1.26.5",
+    "sass-loader": "^8.0.2",
+    "vue-template-compiler": "^2.6.11"
+  }
+}
